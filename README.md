@@ -2,7 +2,7 @@
 
 A free 3D street racing game built with Three.js. Race through 10 laps while dodging police helicopters, missiles, and haunted ghosts!
 
-**[Play Now →](https://racers.solo.engineer/)**
+**[Play Now →](https://opensource.solo.engineer/racers/)**
 
 ![Wasted Wheels Gameplay](screenshot.jpg)
 

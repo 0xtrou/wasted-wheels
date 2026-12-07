@@ -1,10 +1,11 @@
 {
   "name": "racing",
   "version": "1.0.0",
-  "description": "",
+  "description": "Wasted Wheels: free 3D street racing in the browser. https://opensource.solo.engineer/racers/",
   "main": "game.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node scripts/build.mjs",
+    "deploy": "node scripts/build.mjs && npx -y wrangler@4.171.0 deploy"
   },
   "keywords": [],
   "author": "",
@@ -12,5 +13,6 @@
   "type": "commonjs",
   "dependencies": {
     "sharp": "^0.34.5"
-  }
+  },
+  "homepage": "https://opensource.solo.engineer/racers/"
 }

@@ -1,4 +1,4 @@
-// Builds dist/racers/ for the Cloudflare Worker (static assets) at
+// Builds dist/racers/ for Vercel (static output) at
 // https://opensource.solo.engineer/racers/. All game paths are relative, so the
 // files are copied as-is; PostHog is injected when POSTHOG_PROJECT_TOKEN is set.
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";

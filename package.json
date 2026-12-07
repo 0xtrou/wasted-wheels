@@ -5,7 +5,8 @@
   "main": "game.js",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "deploy": "node scripts/build.mjs && npx -y wrangler@4.171.0 deploy"
+    "deploy": "node scripts/deploy.mjs",
+    "deploy:check": "node scripts/deploy.mjs check"
   },
   "keywords": [],
   "author": "",
